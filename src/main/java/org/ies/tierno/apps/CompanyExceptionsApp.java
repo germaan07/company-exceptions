@@ -15,7 +15,7 @@ import java.util.Scanner;
 public class CompanyExceptionsApp implements AppCompany {
     private final Scanner scanner;
     @Override
-    public void run(Company company){
+    public void run(Company company) throws EmployeeNoFoundException, DepartmentNotFoundException {
         menu(company);
     }
 
